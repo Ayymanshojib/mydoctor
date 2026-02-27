@@ -1,0 +1,52 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mydoctor-20260227",
+          "appId": "1:459709805547:android:a37ad5a263bcb6a7615fae",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "mydoctor-20260227",
+          "appId": "1:459709805547:ios:d317dd97f8818b2c615fae",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "mydoctor-20260227",
+          "appId": "1:459709805547:ios:d317dd97f8818b2c615fae",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mydoctor-20260227",
+          "configurations": {
+            "android": "1:459709805547:android:a37ad5a263bcb6a7615fae",
+            "ios": "1:459709805547:ios:d317dd97f8818b2c615fae",
+            "macos": "1:459709805547:ios:d317dd97f8818b2c615fae",
+            "web": "1:459709805547:web:4031e03e3e063f0f615fae",
+            "windows": "1:459709805547:web:b61af1bbaae1747c615fae"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  }
+}
